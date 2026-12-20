@@ -1,17 +1,204 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Uroš Anđelić</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Uroš Anđelić | Senior Software Engineer</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://uroshcs.github.io/">
+  <meta name="description" content="Uroš Anđelić, a senior software engineer in Belgrade. Selected work in Node.js, TypeScript, AI integration and GraphQL.">
+  <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/dm-sans-ext.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="scenes.js"></script>
 </head>
+<body id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" class="symbols">
+    <symbol id="download" viewBox="0 0 24 24">
+      <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/>
+    </symbol>
+    <symbol id="mail" viewBox="0 0 24 24">
+      <rect x="2" y="4.5" width="20" height="15" rx="2.5"/>
+      <path d="m3 6 9 7 9-7"/>
+    </symbol>
+    <symbol id="github" viewBox="0 0 24 24">
+      <path d="M9 21.5v-3a3.6 3.6 0 0 1 .9-2.6C6 15.5 2 14.2 2 8.9a5.3 5.3 0 0 1 1.5-3.7A5 5 0 0 1 3.7 2S5 1.5 8 3.4a14 14 0 0 1 8 0C19 1.5 20.3 2 20.3 2a5 5 0 0 1 .2 3.2A5.3 5.3 0 0 1 22 9c0 5.2-4 6.5-7.9 6.9a3.6 3.6 0 0 1 .9 2.6v3M9 19c-4 1.5-4.3-2.5-6.5-2.5"/>
+    </symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24">
+      <rect x="2" y="2" width="20" height="20" rx="3"/>
+      <path d="M7 10v7m4-7v7m0-4a3 3 0 0 1 6 0v4"/>
+      <circle cx="7" cy="6.8" r=".5"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M4 12h16m-7-7 7 7-7 7"/>
+    </symbol>
+    <symbol id="plus" viewBox="0 0 24 24">
+      <path d="M4 12h16M12 4v16"/>
+    </symbol>
+  </svg>
 
-<body>
-    <h1>
-        <a href="https://github.com/UrosHCS/CV">My CV</a>
-    </h1>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header wrap">
+    <a class="brand" href="#top">
+      <svg width="42" height="36" viewBox="0 0 42 36" aria-hidden="true">
+        <circle cx="30" cy="7" r="4.5" fill="var(--orange)"/>
+        <path d="m2 30 14-24 14 24H2Zm17 0 10-16 11 16H30M10 17l5 2 4-4 4 3"
+              stroke="var(--teal)" stroke-width="3" fill="none" stroke-linejoin="round"/>
+      </svg>
+      Uroš Anđelić
+    </a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="button cv" href="uros-andjelic-cv.pdf" download>
+      <svg class="icon" aria-hidden="true"><use href="#download"/></svg>
+      Download CV
+    </a>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="name">
+      <div class="intro">
+        <p class="location mono">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+            <circle cx="12" cy="10" r="2.8"/>
+          </svg>
+          Belgrade, Serbia
+        </p>
+        <h1 id="name">Uroš Anđelić<span aria-hidden="true">.</span></h1>
+        <p class="role">Senior Software Engineer</p>
+        <p class="bio">I've worked in software since 2017. At Zynca, I build backend services in Node.js and TypeScript and lead our AI integration work.</p>
+        <div class="actions">
+          <a class="button email" href="mailto:uros.andjelic01@gmail.com">
+            <svg class="icon" aria-hidden="true"><use href="#mail"/></svg>
+            Get in touch
+          </a>
+          <a class="social" href="https://github.com/UrosHCS" aria-label="GitHub">
+            <svg class="icon" aria-hidden="true"><use href="#github"/></svg>
+          </a>
+          <a class="social" href="https://linkedin.com/in/urosandjelic" aria-label="LinkedIn">
+            <svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <figure class="scenes" aria-label="Outside of work">
+        <img src="art/skiing.svg" data-label="Skiing" alt="A skier carving through powder beneath a mountain sunset" width="600" height="460">
+        <figcaption hidden>
+          <button type="button" aria-label="Previous illustration">
+            <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+          <span class="caption" aria-live="polite" aria-atomic="true">
+            <span class="counter mono"></span>
+            <span class="label"></span>
+          </span>
+          <button type="button" aria-label="Next illustration">
+            <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="section" id="work" aria-labelledby="work-title">
+      <h2 id="work-title">Selected work</h2>
+      <details class="project">
+        <summary>
+          <svg class="icon badge chat" viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M5 20V8a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3H10l-5 4Z"/>
+            <path d="M12 22a3 3 0 0 0 3 3h7l5 4V15M10 10h8m-8 4h5"/>
+          </svg>
+          <span class="project-title">AI agents for recruiting teams</span>
+          <span class="company">Zynca</span>
+          <svg class="icon toggle" aria-hidden="true"><use href="#plus"/></svg>
+        </summary>
+        <div class="story">
+          <p>I built and operate two production chatbots that use data from Zynca's applicant tracking system. One lets users ask for a custom report in their own words. The other builds pages for our website builder.</p>
+          <p>I implemented streaming and tool calls with the OpenAI Responses API for the first bot and the Vercel AI SDK for the second. The hardest part was getting each bot to call the right tools. We rewrote tool descriptions and put limits on how the bots could call them. Next time I'd start with test cases so I could check each change faster.</p>
+        </div>
+      </details>
+      <details class="project">
+        <summary>
+          <svg class="icon badge deploy" viewBox="0 0 32 32" aria-hidden="true">
+            <rect x="3" y="5" width="26" height="22" rx="3"/>
+            <path d="M3 11h26M8 8h.1m3 0h.1M16 24v-9m-4 4 4-4 4 4"/>
+          </svg>
+          <span class="project-title">Automated deployment for career sites</span>
+          <span class="company">Zynca</span>
+          <svg class="icon toggle" aria-hidden="true"><use href="#plus"/></svg>
+        </summary>
+        <div class="story">
+          <p>I built a tool that lets recruiting teams create a website inside Zynca's applicant tracking system. I automated deployment so each site goes live on the customer's own subdomain.</p>
+        </div>
+      </details>
+      <details class="project">
+        <summary>
+          <svg class="icon badge data" viewBox="0 0 32 32" aria-hidden="true">
+            <ellipse cx="16" cy="7" rx="11" ry="4"/>
+            <path d="M5 7v18c0 5.4 22 5.4 22 0V7M5 16c0 5.4 22 5.4 22 0"/>
+          </svg>
+          <span class="project-title">Eliminating N+1 queries in GraphQL</span>
+          <span class="company">Holycode</span>
+          <svg class="icon toggle" aria-hidden="true"><use href="#plus"/></svg>
+        </summary>
+        <div class="story">
+          <p>Our live chat platform made redundant SQL queries when GraphQL resolved related records. I led the migration to DataLoader so we could batch those lookups and eliminate the N+1 query problem across the API.</p>
+          <a href="https://hackernoon.com/data-loaders-in-a-graphql-server">Read Data Loaders in a GraphQL Server on HackerNoon</a>
+        </div>
+      </details>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+      <div class="about-grid">
+        <div class="story">
+          <p>In 2017, I asked to take on my first programming task. A colleague was struggling to draw a circular personality chart on a web page. I didn't know JavaScript yet, but I knew trigonometry. I used the canvas API to draw each layer and angle the words along its curve.</p>
+          <p>Before software, I studied physical chemistry at the University of Belgrade. I spent nearly five years researching detonation physics at the Military Technical Institute, where I designed instruments for our experiments.</p>
+          <p>Outside work I scuba dive, ski and play guitar. I also have a small home studio.</p>
+        </div>
+        <ol class="career" aria-label="Recent experience">
+          <li>
+            <strong>Zynca</strong>
+            <span class="dates"><time datetime="2024-03">Mar 2024</time> to present</span>
+            Backend Engineer
+          </li>
+          <li>
+            <strong>Nabis</strong>
+            <span class="dates"><time datetime="2023-06">Jun 2023</time> to <time datetime="2024-03">Mar 2024</time></span>
+            Full-stack Engineer
+          </li>
+          <li>
+            <strong>Holycode</strong>
+            <span class="dates"><time datetime="2021-11">Nov 2021</time> to <time datetime="2023-06">Jun 2023</time></span>
+            Full-stack Engineer
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="section wrap" id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Contact</h2>
+    <address>
+      <a href="mailto:uros.andjelic01@gmail.com">
+        <svg class="icon" aria-hidden="true"><use href="#mail"/></svg>
+        uros.andjelic01@gmail.com
+      </a>
+      <a href="https://github.com/UrosHCS">
+        <svg class="icon" aria-hidden="true"><use href="#github"/></svg>
+        GitHub
+      </a>
+      <a href="https://linkedin.com/in/urosandjelic">
+        <svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg>
+        LinkedIn
+      </a>
+      <a href="uros-andjelic-cv.pdf" download>
+        <svg class="icon" aria-hidden="true"><use href="#download"/></svg>
+        Download CV
+      </a>
+    </address>
+  </footer>
 </body>
-
 </html>

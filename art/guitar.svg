@@ -1,0 +1,52 @@
+<svg id="animate" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460">
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      :target .notes {animation:float 3s ease-out}
+      :target .sound {animation:beat .65s ease-in-out 6 alternate}
+    }
+    @keyframes float {from {opacity:0;transform:translate(-14px,52px)}}
+    @keyframes beat {to {opacity:.1}}
+  </style>
+  <defs>
+    <pattern id="grill" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#256364"/>
+      <path d="M0 0h6v6" fill="none" stroke="#092f36" stroke-width="2"/>
+    </pattern>
+    <g id="knob"><circle r="7" fill="#123a3d"/><path d="M0 0v-5" stroke="#faf9f4" stroke-width="2"/></g>
+    <path id="note" d="M0 0v-40l40 -11v38a12 9 -20 1 1 -5 -6v-19L5 -30V0A12 9 -20 1 1 0 -6z"/>
+  </defs>
+  <circle cx="310" cy="227" r="208" fill="#b9e0d3"/>
+  <path fill="#83bdb2" d="M114 298l382 -163 -34 113 54 4 -24 58 -100 106 -191 -12z"/>
+  <ellipse cx="300" cy="396" rx="259" ry="17" fill="#84bdb1"/>
+  <path stroke="#123a3d" stroke-width="5" fill="none" d="M509 268q90 124 19 130l-193 12c-140 7 -84 30 -270 -22"/>
+  <rect x="380" y="218" width="83" height="35" rx="12" stroke="#103337" stroke-width="9" fill="none"/>
+  <rect x="312" y="230" width="226" height="162" rx="12" fill="#103337"/>
+  <rect x="322" y="241" width="206" height="139" rx="7" fill="url(#grill)" stroke="#efdfb9" stroke-width="3"/>
+  <path fill="#efdfb9" d="M322 240h206v35H322z"/>
+  <use href="#knob" x="347" y="257"/><use href="#knob" x="370" y="257"/><use href="#knob" x="393" y="257"/>
+  <use href="#knob" x="416" y="257"/><use href="#knob" x="439" y="257"/>
+  <circle cx="503" cy="256" r="6" fill="#fa672e"/>
+  <path d="M397 304l22 -12 -6 13 33 -13 -23 22 4 -10z" fill="#ffedcc"/>
+  <g transform="translate(162 323) rotate(45)">
+    <path fill="#a5381a" d="M-24 -84C-96 -181 -93 -118 -80 -73C-66 -10 -113 -25 -98 48C-90 92 46 110 78 45L80 7 24 -65Z"/>
+    <path fill="#fa6632" d="M-22 -85C-84 -183 -94 -139 -72 -85C-50 -29 -112 -9 -83 45C-61 86 59 94 83 41C110 -20 53 -26 71 -78C87 -127 45 -99 27 -76Z"/>
+    <path fill="#fff2d4" d="M-33 -87Q-21 -69 25 -81L54 -86C14 -58 70 -1 55 29Q45 43 15 26L-25 19C-8 -52 -55 -39 -33 -87Z"/>
+    <path fill="#13393b" d="M-13 -361H13L19 -53H-19Z"/>
+    <path fill="#e5b571" d="M-13 -296L-23 -366Q-24 -392 -4 -391Q10 -391 9 -363L20 -324 13 -296Z"/>
+    <path d="M-17 -68h34m-34 -9h34m-34 -10h34m-34 -11h34m-34 -12h34m-34 -13h34m-33 -15h32m-32 -16h32m-32 -17h31m-31 -18h31m-30 -19h30m-30 -21h29m-29 -22h29m-28 -23h28m-28 -22h28" stroke="#f1d8ad" fill="none" stroke-width="2"/>
+    <g fill="#153c3e">
+      <rect x="-22" y="-44" width="44" height="13" rx="4"/>
+      <rect x="-22" y="-17" width="44" height="13" rx="4"/>
+      <rect x="-22" y="10" width="44" height="14" rx="2"/>
+      <path d="M-28 -377h14v7h-14zm0 13h14v7h-14zm1 13h14v7h-14zm1 13h14v7h-14zm2 13h14v7h-14zm2 13h14v7h-14z"/>
+    </g>
+    <path stroke="#f6f1cc" stroke-width="1.4" d="M-9 -295L-12 18M-5 -295L-7 18M-1 -295L-2 18M3 -295L3 18M7 -295L8 18M10 -295L13 18"/>
+    <use href="#knob" x="42" y="-11"/><use href="#knob" x="41" y="13"/>
+  </g>
+  <g class="notes" fill="#0f5151">
+    <use href="#note" transform="translate(158 145) rotate(-15)"/>
+    <use href="#note" transform="translate(237 96) scale(.6)"/>
+    <use href="#note" transform="translate(456 184) rotate(14) scale(.8)" fill="#ef602e"/>
+  </g>
+  <path class="sound" fill="none" stroke-linecap="round" stroke="#0f5151" stroke-width="5" d="M552 288q16 28 0 55m15 -66q23 41 0 77M79 156l22 15m-18 11 9 3m21 -48 6 20"/>
+</svg>
