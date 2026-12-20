@@ -12,7 +12,7 @@
   <defs>
     <clipPath id="sea"><circle cx="310" cy="227" r="208"/></clipPath>
     <linearGradient id="depth" x2="0" y2="1">
-      <stop stop-color="#bce8d8"/><stop offset=".45" stop-color="#58b3ac"/><stop offset="1" stop-color="#105051"/>
+      <stop stop-color="#408d9f"/><stop offset=".45" stop-color="#236785"/><stop offset="1" stop-color="#102338"/>
     </linearGradient>
     <g id="fish">
       <path d="M0 0Q18 -17 39 -2l13 -8 -4 10 4 10 -13 -8Q19 17 0 0"/>
@@ -23,16 +23,16 @@
   </defs>
   <g clip-path="url(#sea)">
     <path fill="url(#depth)" d="M0 0h600v460H0z"/>
-    <path fill="#f6fff0" opacity=".18" d="M286 44L92 227 80 304 332 46zm60 5L153 343 311 54zm21 0 -85 274L404 38zM240 44L86 161l33 12z"/>
-    <path fill="#e8fae9" d="M94 55h407l-71 10 -98 -4 -56 9 -87 -4zm123 25h49l-24 6h-50zm145 -4 47 -6 77 6zm-73 14 32 -7 50 7z"/>
-    <path fill="#277e7c" d="M60 230l119 56 39 5 64 47 44 1 45 -38 40 -11 25 -38 110 -60v233H64z"/>
-    <g fill="#236c6c">
+    <path fill="#80f1ea" opacity=".18" d="M286 44L92 227 80 304 332 46zm60 5L153 343 311 54zm21 0 -85 274L404 38zM240 44L86 161l33 12z"/>
+    <path fill="#8adacf" d="M94 55h407l-71 10 -98 -4 -56 9 -87 -4zm123 25h49l-24 6h-50zm145 -4 47 -6 77 6zm-73 14 32 -7 50 7z"/>
+    <path fill="#19516a" d="M60 230l119 56 39 5 64 47 44 1 45 -38 40 -11 25 -38 110 -60v233H64z"/>
+    <g fill="#1e6372">
       <use href="#weed" transform="translate(389 342) scale(.71)"/>
       <use href="#weed" transform="translate(354 355) scale(.47)"/>
       <use href="#weed" transform="translate(191 320) scale(.62)"/>
     </g>
-    <path fill="#164f54" d="M67 253l147 83 53 11 21 28 48 13 64 -55 99 -61 41 193H50z"/>
-    <g fill="#146062">
+    <path fill="#143854" d="M67 253l147 83 53 11 21 28 48 13 64 -55 99 -61 41 193H50z"/>
+    <g fill="#102f48">
       <use href="#fish" transform="translate(141 167) scale(.76)"/>
       <use href="#fish" transform="translate(192 139) scale(.52)"/>
       <use href="#fish" transform="translate(177 190) scale(.45)"/>
@@ -43,9 +43,9 @@
       <use href="#fish" transform="translate(251 309) scale(-.48 .48)"/>
       <use href="#fish" transform="translate(338 274) scale(-.42 .42)"/>
     </g>
-    <path fill="#092f36" d="M57 312l120 41 46 23 43 3 35 28 40 -3 105 -69 40 -50 67 -13v173H57z"/>
+    <path fill="#0b2535" d="M57 312l120 41 46 23 43 3 35 28 40 -3 105 -69 40 -50 67 -13v173H57z"/>
   </g>
-  <g fill="#0b4548">
+  <g fill="#16616a">
     <use href="#weed" transform="translate(129 336) scale(1.32)"/>
     <use href="#weed" transform="translate(89 342) scale(.85)"/>
     <use href="#weed" transform="translate(493 330) scale(1.24)"/>
@@ -53,19 +53,19 @@
   </g>
   <use href="#coral" x="163" y="365" stroke="#fc6939"/>
   <use href="#coral" transform="translate(450 345) scale(1.17)" stroke="#ff7d48"/>
-  <path fill="#092f36" d="M41 360l57 -41 37 8 39 30 39 -7 50 47 -92 -3 -55 -27zm303 43 54 -52 47 -18 32 -37 41 3 47 45 -67 -7 -27 38z"/>
+  <path fill="#0b2535" d="M41 360l57 -41 37 8 39 30 39 -7 50 47 -92 -3 -55 -27zm303 43 54 -52 47 -18 32 -37 41 3 47 45 -67 -7 -27 38z"/>
   <path fill="#24706d" d="M41 360l57 -41 37 8 39 30 -52 -21zm350 7 56 -34 31 -37 40 3 32 32 -62 -19 -28 30z"/>
   <g fill="#ff713e"><use href="#fish" transform="translate(68 212) scale(-1.1 1.1) translate(-52)"/><use href="#fish" transform="translate(148 231) scale(-.62 .62)"/></g>
   <g class="diver">
-    <path fill="#102f34" d="M275 205l49 -26 64 -3 32 -42 13 7 -24 54 -51 12 41 -1 52 -16 3 15 -45 23 -71 1 -50 9 -20 -6z"/>
+    <path fill="#081e2d" d="M275 205l49 -26 64 -3 32 -42 13 7 -24 54 -51 12 41 -1 52 -16 3 15 -45 23 -71 1 -50 9 -20 -6z"/>
     <path fill="#fb692f" d="M417 137l10 -17 9 -42 25 5 -28 62zm29 53 30 -1 49 -17 3 26 -75 9z"/>
     <path fill="#b5d9bf" d="M347 203l48 -12 24 -31 -16 31 -23 13z"/>
     <rect x="281" y="168" width="80" height="23" rx="11" fill="#f1e7c9" transform="rotate(-17 321 179)"/>
     <path fill="#133941" d="M300 172l8 -3 7 24 -9 3zm34 -10 8 -3 7 23 -8 3z"/>
-    <circle cx="258" cy="218" r="22" fill="#102f34"/>
+    <circle cx="258" cy="218" r="22" fill="#081e2d"/>
     <path fill="#ff783c" d="M233 216l20 -9 7 15 -20 8zM283 198l10 -4 14 35 -9 3z"/>
-    <path fill="none" stroke="#102f34" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" d="M302 220l-19 36 -50 -4m-5 -3 -18 3"/>
-    <path fill="none" stroke="#102f34" stroke-width="4" d="M245 234q-5 25 58 -8t-12 -39"/>
+    <path fill="none" stroke="#081e2d" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" d="M302 220l-19 36 -50 -4m-5 -3 -18 3"/>
+    <path fill="none" stroke="#081e2d" stroke-width="4" d="M245 234q-5 25 58 -8t-12 -39"/>
   </g>
   <g class="bubbles" fill="none" stroke="#fffbe6" stroke-width="2">
     <circle cx="232" cy="208" r="3"/><circle cx="220" cy="196" r="5"/><circle cx="234" cy="178" r="8"/><circle cx="255" cy="158" r="4"/><circle cx="246" cy="130" r="11"/><circle cx="266" cy="110" r="5"/>

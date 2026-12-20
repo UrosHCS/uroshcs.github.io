@@ -12,7 +12,7 @@
   <defs>
     <g id="speaker">
       <rect width="102" height="164" rx="8" fill="#123839"/>
-      <rect width="94" height="156" rx="6" x="4" y="4" fill="#21595a"/>
+      <rect width="94" height="156" rx="6" x="4" y="4" fill="#275768"/>
       <circle cx="51" cy="37" r="21" fill="#092e33"/>
       <circle cx="51" cy="37" r="11" fill="#5a9290"/>
       <circle cx="51" cy="106" r="41" fill="#102f35"/>
@@ -22,23 +22,23 @@
       </g>
     </g>
     <pattern id="keys" patternUnits="userSpaceOnUse" width="84" height="48">
-      <rect width="84" height="48" fill="#fff6d9"/>
+      <rect width="84" height="48" fill="#c7dce3"/>
       <path d="M0 0v48m12 0V0m12 0v48m12 0V0m12 0v48m12 0V0m12 0v48" stroke="#173839"/>
       <path d="M12 0v28m12 0V0m24 0v28m12 0V0m12 0v28" stroke="#102f35" stroke-width="7"/>
     </pattern>
     <path id="wave" d="M0 0h6l3 -7 3 14 4 -10 4 6 3 -11 4 16 4 -11 4 4 4 -1h7l3 -5 3 10 3 -7 3 4 4 -5 3 5h8"/>
     <pattern id="panel" width="16" height="48" patternUnits="userSpaceOnUse">
-      <rect width="16" height="48" fill="#296665"/><path d="M4 0v48" stroke="#11454a" stroke-width="6"/>
+      <rect width="16" height="48" fill="#347182"/><path d="M4 0v48" stroke="#17374c" stroke-width="6"/>
     </pattern>
   </defs>
-  <circle cx="310" cy="227" r="208" fill="#b9e0d3"/>
+  <circle cx="310" cy="227" r="208" fill="#1f3748"/>
   <path fill="url(#panel)" d="M143 108l96 -42v143h-96zm321 -4 -96 -38v143h96z"/>
-  <path fill="#174949" d="M24 332h552v15H24z"/>
-  <path fill="#e6b472" d="M24 332l53 -49h446l53 49z"/>
+  <path fill="#754636" d="M24 332h552v15H24z"/>
+  <path fill="#c77f54" d="M24 332l53 -49h446l53 49z"/>
   <use href="#speaker" x="78" y="138"/><use href="#speaker" x="420" y="138"/>
   <path fill="#144449" d="M281 252h38v38l38 11H243l38 -11z"/>
   <rect x="187" y="118" width="226" height="150" rx="8" fill="#0f2f34"/>
-  <path fill="#246366" d="M197 129h206v118H197z"/>
+  <path fill="#164254" d="M197 129h206v118H197z"/>
   <path fill="#5ca09b" d="M197 129h206v12H197zm4 19h21v22h-21zm0 27h21v22h-21zm0 27h21v22h-21z"/>
   <path fill="#ff8751" d="M228 148h154v22H228zm22 27h92v22h-92z"/>
   <path fill="#a9d8be" d="M228 202h75v22h-75zm83 0h70v22h-70z"/>
@@ -54,8 +54,8 @@
   <path fill="url(#keys)" d="M132 336h336v48H132z"/>
   <path stroke="#142f34" stroke-width="9" stroke-dasharray="8 5" d="M143 322h78m146 0h90"/>
   <path stroke="#ff8650" stroke-width="9" stroke-dasharray="8 5" d="M242 322h42"/>
-  <path fill="#112f34" d="M52 271h12v111H52zm-28 107h70v10H24z"/>
+  <path fill="#356473" d="M52 271h12v111H52zm-28 107h70v10H24z"/>
   <rect x="36" y="183" width="44" height="86" rx="22" fill="#f56b37"/>
   <path stroke="#153c3e" stroke-width="5" d="M37 205h42m-43 11h44m-44 11h44m-44 11h44"/>
-  <path fill="none" stroke="#112f34" stroke-width="8" d="M27 232v14a31 31 0 0 0 62 0v-14"/>
+  <path fill="none" stroke="#356473" stroke-width="8" d="M27 232v14a31 31 0 0 0 62 0v-14"/>
 </svg>
